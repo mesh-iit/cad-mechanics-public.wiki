@@ -3,4 +3,4 @@ Welcome to the cad-mechanics-public wiki!
 
 # Configurations
 
-Creo mechanism to URDF
+[CREO mechanism to URDF](https://github.com/icub-tech-iit/cad-mechanics-public/wiki/Creo-mechanism-to-URDF)
