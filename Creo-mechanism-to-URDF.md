@@ -12,7 +12,7 @@ The CAD model of a robot is too complex to directly obtain a URDF from it and is
 The main workflow to obtain a URDF file starting from a CAD model is as follows:   
 `CAD (Creo) → SimMechanics (MathWorks) → URDF`
 
-Hereafter, a quick overview of the process' main concepts, with reference links to the official documentation:
+Hereafter a quick overview of the process main concepts, with reference links to the official documentation:
 
 - [datums and frames](http://support.ptc.com/help/creo/creo_pma/usascii/index.html#page/detail%2FAbout_Using_Reference_Datums.html%23)
 - [simplified representations](http://support.ptc.com/help/creo/creo_pma/usascii/index.html#page/assembly/asm/asm_two_sub/About_Creating_Simplified_Representations.html)
@@ -43,9 +43,10 @@ There are some components whose corresponding parts contain a joint within. As f
 <p align="center">
 <img height="300" src="https://user-images.githubusercontent.com/15085666/77440664-d9ac2800-6de8-11ea-8779-9cf96196d9fd.JPG">
 </p>
-In this particular case, we decided **as a standard that the whole bearing must be included in the link containing the outer ring**.
 
-The harmonic drive usually is considered as a part of the child link. Nevertheless, if it is possible to differentiate between its components, it is better to make the wave generator jointed to the motor shaft.
+In this particular case, we decided **as a standard** that 
+- the whole bearing must be included in the link containing the outer ring.
+- the harmonic drive is considered as a part of the child link. Nevertheless, if it is possible to differentiate between its components, it is better to make the wave generator jointed to the motor shaft.
 
 Finally, it is of fundamental importance that the mass of the Simplified Representation is equivalent to the mass of the real link.
 
@@ -182,7 +183,7 @@ After having obtained the CAD assembly file, we need to follow these steps:
 ### Dependencies
 - Creo
 - Matlab [version <= 2017a]
-The version is important because from version 2017b the first generation CAD exportation has been decrecated
+The version is important because from version 2017b the first generation CAD exportation has been deprecated
 - Simscape Multibody Link Plug-In [version <= 5.0]
 Follow [this guide](https://it.mathworks.com/help/physmod/smlink/ug/installing-and-linking-simmechanics-link-software.html) for the installation
 
