@@ -9,7 +9,8 @@ The CAD model of a robot is too complex to directly obtain a URDF from it and is
 - with additional frames (datum, axes, frames) to assemble the sub-parts
 
 ## Main steps and tools
-The main workflow to obtain a URDF file starting from a CAD model is as follow: CAD (Creo) → SimMechanics (MathWorks) → URDF
+The main workflow to obtain a URDF file starting from a CAD model is as follows:   
+`CAD (Creo) → SimMechanics (MathWorks) → URDF`
 
 Hereafter, a quick overview of the process' main concepts, with reference links to the official documentation:
 
