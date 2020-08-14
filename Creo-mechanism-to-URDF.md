@@ -87,7 +87,7 @@ Before proceeding, it is necessary to perform some preliminary operations:
 <p align="center">
 <img height="350" src="https://user-images.githubusercontent.com/8970230/79969936-78807e80-8492-11ea-9da5-b8aaa9f1591e.jpg">
 </p>
-1. Prepare a document that describes the name and location of all the additional sensors.
+4. Prepare a document that describes the name and location of all the additional sensors.
 
 ## How to define the Simplified Representations
 1. Open the **top level assembly** and create a new simplified representation (Simp Rep) to group parts. Name the simplified representation as: `SIM_ ` + `name of the link that it represents`.
