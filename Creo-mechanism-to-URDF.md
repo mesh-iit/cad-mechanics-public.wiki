@@ -9,7 +9,7 @@ The CAD model of a robot is too complex to directly obtain a URDF from it and is
 - with additional frames (datum, axes, frames) to assemble the sub-parts
 
 ## Main steps and tools
-The main workflow to obtain a URDF file starting from a CAD model is as follows:   
+The main workflow to obtain a URDF file starting from a CAD model is as follows:
 `CAD (Creo) → SimMechanics (MathWorks) → URDF`
 
 Hereafter a quick overview of the process main concepts, with reference links to the official documentation:
@@ -44,7 +44,7 @@ There are some components whose corresponding parts contain a joint within. As f
 <img height="300" src="https://user-images.githubusercontent.com/15085666/77440664-d9ac2800-6de8-11ea-8779-9cf96196d9fd.JPG">
 </p>
 
-In this particular case, we decided **as a standard** that 
+In this particular case, we decided **as a standard** that
 - the whole bearing must be included in the link containing the outer ring.
 - the harmonic drive is considered as a part of the child link. Nevertheless, if it is possible to differentiate between its components, it is better to make the wave generator jointed to the motor shaft.
 
@@ -89,7 +89,7 @@ Before proceeding, it is necessary to perform some preliminary operations:
 </p>
 4. Prepare a document that describes the name and location of all the additional sensors.
 
-## How to define the Simplified Representations
+## Define the Simplified Representations
 1. Open the **top level assembly** and create a new simplified representation (Simp Rep) to group parts. Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents`.
 <p align="center">
 <img height="350" src="https://user-images.githubusercontent.com/15085666/79769880-f62a7a00-832c-11ea-91b8-c09e7c3ec0ff.JPG">
@@ -99,10 +99,10 @@ Before proceeding, it is necessary to perform some preliminary operations:
 <img height="350" src="https://user-images.githubusercontent.com/15085666/79768968-cd55b500-832b-11ea-9584-3883e05289cf.JPG">
 </p>
 1. Set the main assembly in the "active" state.  ?????? DUPLICATE?????
-1. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.  
+1. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.
 Pay attention to include all the parts, including screws!
 
-### How to add datums
+### Add datums
 1. Open the main assembly.
 1. Open the proper simplified representation to add datums. Remember, they are related to **joints**.
 1. Add datums with the proper nomenclature. We decided the following standard for the joint references:
@@ -120,7 +120,7 @@ For the electronic boards and sensors frames, we decided the following standard:
 <img height="210" src="https://user-images.githubusercontent.com/15085666/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG">
 </p>
 
-## How to generate a ShrinkWrap
+## Generate the ShrinkWrap
 Here below the steps that are necessary to complete the task:
 1. Open the main assembly.
 1. Open the proper simplified representation that must be shrinkwrapped.
@@ -166,22 +166,22 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 1. Select the **accuracy** (suggested value is fine).
 1. For each link in the link list, we have to repeat the aforementioned procedure.
 1. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm as for example) have same masses and inertial values!
-1. Create a new simulation mechanism and assemble the robot using the shrunk parts.
-Pay attention to assemble it as the original one.
+
+## Create the Creo  Mechanism model
+Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assemble it as the original one.
 
 # From CREO Mechanism to URDF
 After having obtained the CAD assembly file, we need to follow these steps:
 
-1. Generate the XML
-1. Decrease the size of the meshes
+1. Generate the XML SimMechanics model
+1. Decrease the size of the meshes (if necessary, namely less than ~ 1 Mb in size)
 1. Create the URDF
 
 ## Generate the XML
-- Input: CAD assembly files (Creo or SolidWorks files, in the specific case the Creo Mechanism created before)
-- Output: XML model description file and .stl mesh files, you can visualize the meshes with MeshLab or Blender
+- Input: CAD assembly files (the Creo Mechanism model created in the previous section)
+- Output: XML model description file and .stl mesh files
 
 ### Dependencies
-- Creo
 - Matlab [version <= 2017a]
 The version is important because from version 2017b the first generation CAD exportation has been deprecated
 - Simscape Multibody Link Plug-In [version <= 5.0]
@@ -194,15 +194,16 @@ Follow [this guide](https://it.mathworks.com/help/physmod/smlink/ug/installing-a
 <p align="center">
   <img src="https://user-images.githubusercontent.com/38210073/63421866-9bd9c200-c409-11e9-9c66-92d04db2f469.png">
 </p>
-1. Select the **settings**
+
+3. Select the **settings**
 <p align="center">
   <img height="400" src="https://user-images.githubusercontent.com/38210073/61544296-71c96480-aa45-11e9-8863-0b68da2d4ffd.png">
 </p>
-1. **Export** the model selecting Tools\Simscape Multibody link\Export\Simscape Multibody First Generation (1G)
+
+4. **Export** the model selecting Tools\Simscape Multibody link\Export\Simscape Multibody First Generation (1G)
 <p align="center">
   <img src="https://user-images.githubusercontent.com/38210073/63422090-04c13a00-c40a-11e9-9d1f-70f2546a18d1.png">
 </p>
-1. The xml and the meshes will be generated automatically
 
 ## Decrease the size of the meshes
 If the weight of the meshes is relevant, it's possible to reduce their size using [MeshLab](http://www.meshlab.net/). [Here](http://www.meshlab.net/)\
@@ -223,7 +224,8 @@ If the weight of the meshes is relevant, it's possible to reduce their size usin
 1. When the desired reduction is achieved, save the new mesh
 
 ## Generate the urdf
-To convert from SimMechanics Link XML to URDF the tool to be used is the one available on GitHub https://github.com/robotology-playground/simmechanics-to-urdf, authored by Silvio Traversaro.
-Input: XML model description file from SimMechanics Link.
-Optional inputs: .csv file with joint and actuator specifications, yaml configuration file
-Output: XML model description (URDF)
+To convert from the SimMechanics XML model to the URDF model we exploit the tool [simmechanics-to-urdf](https://github.com/robotology-playground/simmechanics-to-urdf), authored by Silvio Traversaro.
+
+Input: SimMechanics XML model.
+Optional inputs: .csv file with joint and actuator specifications, yaml configuration file.
+Output: URDF XML file.
