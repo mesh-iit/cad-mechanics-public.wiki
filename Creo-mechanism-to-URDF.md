@@ -91,15 +91,19 @@ Before proceeding, it is necessary to perform some preliminary operations:
 
 ## Define the Simplified Representations
 1. Open the **top level assembly** and create a new simplified representation (Simp Rep) to group parts. Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents`.
+
 <p align="center">
 <img height="350" src="https://user-images.githubusercontent.com/15085666/79769880-f62a7a00-832c-11ea-91b8-c09e7c3ec0ff.JPG">
 </p>
-1. Set the main assembly in "master rep" state, to ensure not to forget any of the parts.
+
+2. Set the main assembly in "master rep" state, to ensure not to forget any of the parts.
+
 <p align="center">
 <img height="350" src="https://user-images.githubusercontent.com/15085666/79768968-cd55b500-832b-11ea-9584-3883e05289cf.JPG">
 </p>
-1. Set the main assembly in the "active" state.  ?????? DUPLICATE?????
-1. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.
+
+3. In the window on the right set as visible all components in the "active" state.
+4. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.
 Pay attention to include all the parts, including screws!
 
 ### Add datums
