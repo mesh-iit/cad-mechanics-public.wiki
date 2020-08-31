@@ -139,7 +139,7 @@ Here below the steps that are necessary to complete the task:
 <img height="600" src="https://user-images.githubusercontent.com/15085666/77480275-ad60cd80-6e21-11ea-9a43-643b4153130c.jpg">
 </p>
 
-1. To include the correct datum references is really useful the "find" tool, after having properly named frames and references as previously described.
+8. To include the correct datum references is really useful the "find" tool, after having properly named frames and references as previously described.
 Hereafter we can see an example
 
 <p align="center">
@@ -156,21 +156,21 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 <img height="350" src="https://user-images.githubusercontent.com/15085666/81268811-b8299780-9048-11ea-8c54-e7bd9caf91ef.jpg">
 </p>
 
-1. Check the "Assign mass properties" checkbox
-1. Uncheck the "Use default template" checkbox and select the correct **template**
+9. Check the "Assign mass properties" checkbox
+10. Uncheck the "Use default template" checkbox and select the correct **template**
 
 <p align="center">
   <img height="600" src="https://user-images.githubusercontent.com/38210073/59039791-c2aa4280-8875-11e9-8a85-b7e2fa106e9f.png">
 </p>
 
-1. Browse the **sim_start_part.prt** file
+11. Browse the **sim_start_part.prt** file
 <p align="center">
   <img height="600" src="https://user-images.githubusercontent.com/38210073/63421406-d2fba380-c408-11e9-8b43-bbd1e86fab55.png">
 </p>
 
-1. Select the **accuracy** (suggested value is fine).
-1. For each link in the link list, we have to repeat the aforementioned procedure.
-1. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm as for example) have same masses and inertial values!
+12. Select the **accuracy** (suggested value is fine).
+13. For each link in the link list, we have to repeat the aforementioned procedure.
+14. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm as for example) have same masses and inertial values!
 
 ## Create the Creo  Mechanism model
 Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assemble it as the original one.
