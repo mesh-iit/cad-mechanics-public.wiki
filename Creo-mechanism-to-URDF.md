@@ -39,7 +39,7 @@ To do this, the Creo Parametric feature of simplified representations is employe
 
 In selecting components, pay attention to not forget any part belonging to the link. As detailed in the following procedure, a best practice is to **include all the assemblies** containing at least one link part, and subsequently **exclude all the parts** not belonging to the link.
 
-There are some components whose corresponding parts contain a joint within. As for example, the bearings.
+There are some components whose corresponding parts contain a joint within. As for example, the bearings and the harmonic drives.
 <p align="center">
 <img height="300" src="https://user-images.githubusercontent.com/15085666/77440664-d9ac2800-6de8-11ea-8779-9cf96196d9fd.JPG">
 </p>
