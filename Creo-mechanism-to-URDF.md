@@ -71,7 +71,7 @@ Concerning the frames used to define the sensors position and orientation we can
    - The measurement frame of the 6-axis Force Torque sensors.
 
 These SF must be created at the _sensor lowest possible level_ to avoid duplicated names. This is fundamental because when we'll generate the SimMechanics model Creo needs to know which frame to export. The _sensor lowest possible level_ is defined as follows:
-> it is the ????????????????????????
+> it is the lowest possible level that allows avoiding to have duplicated values.
 
 Eventually, it is really important to define a proper nomenclature for the SF, in order to easily retrieve them during the Shrinkwrap generation step (see below in "How To Generate a Shrinkwrap" section).
 
