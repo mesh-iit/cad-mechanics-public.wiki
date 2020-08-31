@@ -110,8 +110,8 @@ Pay attention to include all the parts, including screws!
 1. Open the main assembly.
 1. Open the proper simplified representation to add datums. Remember, they are related to **joints**.
 1. Add datums with the proper nomenclature. We decided the following standard for the joint references:
-   - joint name_ constraint name (axis, translations plane, reference plane),
-   - joint name_csys (frames).
+   - `joint name_ constraint name` (axis, translations plane, reference plane),
+   - `joint name_csys` (frames).
 
 ### Add Sensor Frames
 1. Open the main assembly.
