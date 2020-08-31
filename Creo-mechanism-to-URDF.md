@@ -102,7 +102,7 @@ Before proceeding, it is necessary to perform some preliminary operations:
 <img height="350" src="https://user-images.githubusercontent.com/15085666/79768968-cd55b500-832b-11ea-9584-3883e05289cf.JPG">
 </p>
 
-3. In the model graphic window set as "visible" all components in the "active" state.
+3. In the `Model Graphics` window set as "visible" all components in the "active" state.
 4. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.
 Pay attention to include all the parts, including screws!
 
