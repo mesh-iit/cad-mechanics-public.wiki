@@ -28,7 +28,7 @@ The workflow described in this page is based on several assumptions regarding th
 A Creo assembly is not assembled with "mechanism" constraints because it would be too complex to manage and would require too much hardware resources. Moreover, the CAD model has to respect the robot's sub-assemblies mounting sequence and logic, and this implies that the subdivision in sub-assemblies does not correspond to the subdivision in link geometries.
 
 # Preliminary concepts
-In the following sections we define the guidelines to generate a Mechanism model compliant with the iCub Tech Facility standards.
+In the following sections, we define the guidelines to generate a Mechanism model compliant with the iCub Tech Facility standards.
 
 ## Simplified Representations
 The first part of the process consists of generating link geometries. This is done by **grouping together parts that move together** into single geometries.
@@ -56,8 +56,8 @@ The CAD model shall be updated to contain also a series of datum geometries (axi
 ### Mechanism Assembling Geometries (MAG)
 The geometries used to assemble the Mechanism model are of particular importance because of the unpredictability of the Shrinkwrap's mesh (see the Shrinkwrap section for more details), which makes not possible to rely on the resulting part geometries to define the joints.
 
-Depending on the joint type, we employ mainly planes, axis, and coordinate systems. Each MAG is strictly related to a single robot joint. Furthermore, in order to avoid replicating the same geometries in all the robots top level assemblies, we decided to add the MAG at the _joint lowest possible level_ in the robot model tree. Specifically, the _joint lowest possible level_ is so defined:
->Is the smallest assembly containing both a part of the "father" link (previous link in the kinematic chain) and a part of the "son" link (following link in the kinematic chain). It has be unique, and this must be always verified.
+Depending on the joint type, we employ mainly **planes**, **axis**, and **coordinate systems**. Each MAG is strictly related to a single robot joint. Furthermore, in order to avoid replicating the same geometries in all the robots top-level assemblies, we decided to add the MAG at the _joint lowest possible level_ in the robot model tree. Specifically, the _joint lowest possible level_ is so defined:
+>Is the smallest assembly containing both a part of the "father" link (previous link in the kinematic chain) and a part of the "son" link (following link in the kinematic chain). It has to be unique, and this must be always verified.
 
 NOTE: the _joint lowest possible level_ can not be a part because a part is often used in different subassemblies of the robot and would not be possible to assign unique labels/names to the MAG.
 
@@ -223,7 +223,7 @@ If the weight of the meshes is relevant, it's possible to reduce their size usin
 
 1. When the desired reduction is achieved, save the new mesh
 
-## Generate the urdf
+## Generate the URDF
 To convert from the SimMechanics XML model to the URDF model we exploit the tool [simmechanics-to-urdf](https://github.com/robotology-playground/simmechanics-to-urdf), authored by Silvio Traversaro.
 
 Input: SimMechanics XML model.
