@@ -119,7 +119,7 @@ Pay attention to include all the parts, including screws!
 1. Open the proper simplified representation to add frames. Remember, they are related to **links**.
 1. Add frames with the proper nomenclature by adding a prefix related to the frame.
 For the electronic boards and sensors frames, we decided the following standard:
-  `- frame type _ link name _ sensor name`
+  `SCSYS _ link name _ sensor name`
 
 <p align="center">
 <img height="210" src="https://user-images.githubusercontent.com/15085666/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG">
