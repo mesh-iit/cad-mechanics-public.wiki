@@ -67,6 +67,7 @@ Concerning the frames used to define the sensors position and orientation we can
    - The measurement frame of the gyroscopes.
    - The measurement frame of the IMUs.
    - The measurement frame of the 6-axis Force Torque sensors.
+   - The measurement frame of the center of the skin triangles.
 
 These SF must be created at the _sensor lowest possible level_ to avoid duplicated names. This is fundamental because when we'll generate the SimMechanics model Creo needs to know which frame to export. The _sensor lowest possible level_ is defined as follows:
 > it is the lowest possible level that allows avoiding to have duplicated values.
@@ -124,7 +125,7 @@ Possible `sensor name`s:
 - `DEPTH` - depth sensor
 - `RGB` - classical RGB camera
 - `ACC` - accelerometer
-- `SKIN` - skin triangle center
+- `SKIN` - skin triangle center. In this case, each coordinate frame shall be oriented with the z axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
 
 <p align="center">
 <img height="210" src="https://user-images.githubusercontent.com/15085666/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG">
