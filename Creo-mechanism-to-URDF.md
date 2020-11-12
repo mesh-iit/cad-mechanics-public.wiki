@@ -117,7 +117,7 @@ Pay attention to include all the parts, including screws!
 1. Open the proper simplified representation to add frames. Remember, they are related to **links**.
 1. Add frames with the proper nomenclature by adding a prefix related to the frame.
 For the electronic boards and sensors frames, we decided the following standard:
-  `SCSYS _ link name _ sensor name`
+  `SCSYS _ link name _ sensor name`.  
 Possible `sensor name`s:
 - `FT` - Force Torque sensor (either 45 or 58)
 - `IMU` - Inertial Measurement Unit
