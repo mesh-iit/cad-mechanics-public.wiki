@@ -1,5 +1,3 @@
-> Restructuring the guide. WIP
-
 # Introduction
 The CAD model of a robot is too complex to directly obtain a URDF from it and is divided into sub-assemblies following the assemblies logic and sequence, so does not respect the division into "links". It's necessary to obtain a model that is:
 
