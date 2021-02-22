@@ -74,15 +74,12 @@ N.B.
 
 link frames could be created at e "local top level" (i.e. upperbody, right arm, legs....)
 
-### Mechanism Assembling Geometries (MAG)
-The geometries used to assemble the Mechanism model are of particular importance because of the unpredictability of the Shrinkwrap's mesh (see the Shrinkwrap section for more details), which makes not possible to rely on the resulting part geometries to define the joints.
-
-Depending on the joint type, we employ mainly **planes**, **axis**, and **coordinate systems**. Each MAG is strictly related to a single robot joint. Furthermore, in order to avoid replicating the same geometries in all the robots top-level assemblies, we decided to add the MAG at the _joint lowest possible level_ in the robot model tree. Specifically, the _joint lowest possible level_ is so defined:
->Is the smallest assembly containing both a part of the "father" link (previous link in the kinematic chain) and a part of the "son" link (following link in the kinematic chain). It has to be unique, and this must be always verified.
-
-NOTE: the _joint lowest possible level_ can not be a part because a part is often used in different subassemblies of the robot and would not be possible to assign unique labels/names to the MAG.
-
-Eventually, it is really important to define a proper nomenclature for these frames, in order to easily retrieve them during the Shrinkwrap generation (see below in "How To Generate a Shrinkwrap" section).
+### Modular approach
+Since there are anatomical parts that can belongs to different robots ( e.g. the head) we can treat them as a stand alone robot.  For example lets consider the head: 
+* Has its own `root_link` from which it starts it's own model tree
+* Simp rep for head's sub-links are in the head assembly (not in the whole robot assambly)
+* Both the parts will contain a frame named `parentlink_childlink_interface_csys` ( in the example CHEST_NECK_INTERFACE_CSYS)
+* They will be mounted in the mechanism with a frame-frame `User defined` - `Fully constrained` joint
 
 ### Sensors frames (SF)
 Concerning the frames used to define the sensors position and orientation we can have:
