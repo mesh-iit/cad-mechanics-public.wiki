@@ -57,18 +57,17 @@ we have to create:
 * a joint reference plane `joint_name_RF_PLANE`  (trough the axis, moving with the joint it indicates how many degrees the joint rotates)
 * a link frame `SCSYS_link_name` defined as follow:
 
-
     - X axis pointing forward
     - Z axis pointing up
     - Y axis to complete the right-handed triplet
-    -one of the axes has to be coincident with the parent joint axis
+    - one of the axes has to be coincident with the parent joint axis
 
 when it's not applicable:
 
     - Z axis is the one pointing upwards at the most
     - X axis pointing forward at the most
     - Y axis to complete the right-handed triplet
-    -one of the axes has to be coincident with the parent joint axis
+    - one of the axes has to be coincident with the parent joint axis
 
 ### Mechanism Assembling Geometries (MAG)
 The geometries used to assemble the Mechanism model are of particular importance because of the unpredictability of the Shrinkwrap's mesh (see the Shrinkwrap section for more details), which makes not possible to rely on the resulting part geometries to define the joints.
