@@ -109,7 +109,7 @@ Before proceeding, it is necessary to perform some preliminary operations:
 4. Prepare a document that describes the name and location of all the additional sensors.
 
 ## Define the Simplified Representations
-1. Open the **top-level assembly** and create a new simplified representation (Simp Rep) to group parts. Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents`.
+1. Open the **top-level assembly** and create a new simplified representation (Simp Rep) to group parts.  Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents`.
 
 <p align="center">
 <img height="350" src="https://user-images.githubusercontent.com/15085666/79769880-f62a7a00-832c-11ea-91b8-c09e7c3ec0ff.JPG">
@@ -124,7 +124,7 @@ Before proceeding, it is necessary to perform some preliminary operations:
 3. In the `Model Graphics` window set as "visible" all components in the "active" state.
 4. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.
 Pay attention to include all the parts, including screws!
-5. Name the obtained simple representation as to the interested link, adding the "SIM_" prefix to keep things tidy (refer to the subtree wiki page above) and save. 
+
 
 ### Add datums
 1. Open the main assembly.
