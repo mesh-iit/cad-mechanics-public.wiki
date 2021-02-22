@@ -197,9 +197,10 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 
 ## Create the Creo  Mechanism model
 Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assemble it as the original one.
-* root link has to be the first part in the assembly
-* link sholud be assembled using the datums we created (axis, transition plane, reference plane)
-* joints has to be set in zero position
+* root link has to be the first part in the assembly.
+* link sholud be assembled using the datums we created (axis, transition plane, reference plane).
+* joints has to be set in zero position.
+* FT sensors have to be considered as joints, the FTsensor as a whole belongs to one of the links and is connected tu the other with a frame-frame `User defined` - `Fully constrained` joint
 
 # From CREO Mechanism to URDF
 After having obtained the CAD assembly file, we need to follow these steps:
