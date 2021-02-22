@@ -44,12 +44,30 @@ There are some components whose corresponding parts contain a joint within. As f
 
 In this particular case, we decided **as a standard** that
 - the whole bearing must be included in the link containing the outer ring.
-- the harmonic drive is considered as a part of the child link. Nevertheless, if it is possible to differentiate between its components, it is better to make the wave generator jointed to the motor shaft.
+- the harmonic drive has to be included in the link where it's main part belongs. Nevertheless, if it is possible to differentiate between its components, it is better to make the wave generator jointed to the motor shaft.
 
 Finally, it is of fundamental importance that the mass of the Simplified Representation is equivalent to the mass of the real link.
 
 ## Additional datums
 The CAD model shall be updated to contain also a series of datum geometries (axis, planes, frames) that will be used to generate the URDF model. Specifically, we have to create geometries that will be used to assemble the Mechanism model and define the corresponding joints and geometries that will be used to define the location of specific sensors of the robot.
+we have to create:
+a joint axis 'joint_name_AXIS'
+a joint translation plane 'joint_name_TR_PLANE' (perpendicular to the axis, it indicates in wich point of the axis the two links has to be)
+a joint reference plane 'joint_name_RF_PLANE'  (trough the axis, moving with the joint it indicates how many degrees the joint rotates)
+a link frame 'SCSYS_link_name' defined as follow
+
+ - every link has an attached frame with:
+    - X axis pointing forward
+    - Z axis pointing up
+    - Y axis to complete the right-handed triplet
+- one of the axes has to be coincident with the parent joint axis
+
+when it's not applicable:
+- one axis is coincident with the joint axis
+- Z axis is the one pointing upwards at the most
+- X axis pointing forward at the most
+- Y axis to complete the right-handed triplet
+
 
 ### Mechanism Assembling Geometries (MAG)
 The geometries used to assemble the Mechanism model are of particular importance because of the unpredictability of the Shrinkwrap's mesh (see the Shrinkwrap section for more details), which makes not possible to rely on the resulting part geometries to define the joints.
