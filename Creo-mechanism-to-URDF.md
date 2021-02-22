@@ -78,7 +78,7 @@ link frames could be created at e "local top level" (i.e. upperbody, right arm, 
 Since there are anatomical parts that can belongs to different robots ( e.g. the head) we can treat them as a stand alone robot.  For example lets consider the head: 
 * Has its own `root_link` from which it starts it's own model tree
 * Simp rep for head's sub-links are in the head assembly (not in the whole robot assambly)
-* Both the parts will contain a frame named `parentlink_childlink_interface_csys` ( in the example CHEST_NECK_INTERFACE_CSYS)
+* Both the parts contain a frame named `parentlink_childlink_interface_csys` (e.g. CHEST_NECK_INTERFACE_CSYS)
 * They will be mounted in the mechanism with a frame-frame `User defined` - `Fully constrained` joint
 
 ### Sensors frames (SF)
