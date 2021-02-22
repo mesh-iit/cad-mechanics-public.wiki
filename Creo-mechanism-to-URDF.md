@@ -57,7 +57,6 @@ These datums has to be created in the smallest assembly that "represent" the joi
 * a joint translation plane `joint_name_TR_PLANE` (perpendicular to the axis, it indicates in wich point of the axis the two links has to be)
 * a joint reference plane `joint_name_RF_PLANE`  (trough the axis, moving with the joint it indicates how many degrees the joint rotates)
 * a link frame `SCSYS_link_name` defined as follow:
-
     - X axis pointing forward
     - Z axis pointing up
     - Y axis to complete the right-handed triplet
