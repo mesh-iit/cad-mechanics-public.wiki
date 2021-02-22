@@ -50,7 +50,8 @@ Finally, it is of fundamental importance that the mass of the Simplified Represe
 
 ## Additional datums
 The CAD model shall be updated to contain also a series of datum geometries (axis, planes, frames) that will be used to generate the URDF model. Specifically, we have to create geometries that will be used to assemble the Mechanism model and define the corresponding joints and geometries that will be used to define the location of specific sensors of the robot.
-we have to create:
+
+These datums has to be created in the smallest assembly that "represent" the joint:
 
 * a joint axis `joint_name_AXIS`
 * a joint translation plane `joint_name_TR_PLANE` (perpendicular to the axis, it indicates in wich point of the axis the two links has to be)
