@@ -192,6 +192,7 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 </p>
 
 12. Select the **accuracy** (suggested value is fine).
+12. Save it in `cad-mechanics\projects\simulation_model`
 13. For each link in the link list, we have to repeat the aforementioned procedure.
 14. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm as for example) have same masses and inertial values!
 
@@ -201,7 +202,8 @@ Create a new simulation mechanism and assemble the robot using the shrunk parts.
 * link sholud be assembled using the datums we created (axis, transition plane, reference plane).
 * joints has to be set in zero position.
 * FT sensors have to be considered as joints, the FTsensor as a whole belongs to one of the links and is connected tu the other with a frame-frame `User defined` - `Fully constrained` joint.
-* assembly name is line `sim_icub3_upperbody.asm` sim_icub3.asm` `sim_head`
+* assembly name is like `sim_icub3_upperbody.asm` sim_icub3.asm` `sim_head`.
+* it has to be stored in `cad-mechanics\projects\simulation_model`
 
 # From CREO Mechanism to URDF
 After having obtained the CAD assembly file, we need to follow these steps:
