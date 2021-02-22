@@ -156,6 +156,7 @@ Here below the steps that are necessary to complete the task:
 1. Select the creation method (Faceted Solid).
 1. Select the **quality** (6-9) (if the meshes are not well generated, try to decrease the quality)
 1. Select the **references** (e.g. axis, planes, ...) (see [the rules](https://github.com/dic-iit/element_ironcub-design/wiki/ShrinkWrap-&-Creo-Mechanism-Rules) in the joints that have been decided and defined in the aforementioned passages with the "Include Datum References" > "Select Datum" option to assemble the robot mechanism afterwards.
+1. Give it the same name of the SimpRep
 
 <p align="center">
 <img height="600" src="https://user-images.githubusercontent.com/15085666/77480275-ad60cd80-6e21-11ea-9a43-643b4153130c.jpg">
