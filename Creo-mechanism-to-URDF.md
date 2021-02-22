@@ -152,7 +152,6 @@ Possible `sensor name`s:
 Here below the steps that are necessary to complete the task:
 1. Open the main assembly.
 1. Open the proper simplified representation that must be shrinkwrapped.
-1. Erase non-displayed components.
 1. Save As - Type [ShrinkWrap](http://support.ptc.com/help/creo/creo_pma/usascii/index.html#page/assembly%2Fasm%2Fasm_three_sub%2FAbout_Shrinkwrap_Models.html%23)
 1. Select the creation method (Faceted Solid).
 1. Select the **quality** (6-9) (if the meshes are not well generated, try to decrease the quality)
