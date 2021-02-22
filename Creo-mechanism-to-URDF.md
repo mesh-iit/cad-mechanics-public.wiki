@@ -127,9 +127,7 @@ Pay attention to include all the parts, including screws!
 ### Add datums
 1. Open the main assembly.
 1. Open the proper simplified representation to add datums. Remember, they are related to **joints**.
-1. Add datums with the proper nomenclature. We decided the following standard for the joint references:
-   - `joint name_ constraint name` (axis, translations plane, reference plane),
-   - `joint name_csys` (frames).
+1. Add datums we created [here](https://github.com/icub-tech-iit/cad-mechanics-public/wiki/Creo-mechanism-to-URDF#additional-datums) related to parent joint, child(ren) joint(s) and the link frame
 
 ### Add Sensor Frames
 1. Open the main assembly.
